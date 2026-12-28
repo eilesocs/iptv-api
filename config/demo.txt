@@ -77,3 +77,89 @@ CETV-4
 汕头文旅
 茂名综合
 茂名公共
+
+🌏港澳台/华语,#genre#
+凤凰中文
+凤凰资讯
+凤凰香港
+翡翠台
+明珠台
+无线新闻台
+ViuTV
+RTHK 31
+RTHK 32
+中天新闻
+东森新闻
+民视新闻
+三立新闻
+TVBS新闻
+华视新闻
+公视
+靖天电影
+纬来电影
+新唐人
+CNA
+
+🌍国际新闻与综合,#genre#
+CGTN
+CGTN Documentary
+BBC News
+CNN
+CNN International
+Al Jazeera English
+DW English
+France 24 English
+NHK World-Japan
+Arirang TV
+Bloomberg TV
+CNBC
+Euronews English
+Sky News
+ABC News Live
+CBS News
+NBC News NOW
+Fox LiveNOW
+KBS World
+RT News
+WION
+TRT World
+
+🎬电影与剧场,#genre#
+CHC动作电影
+CHC家庭影院
+CHC影迷电影
+1905电影网
+CCTV-6
+Plex Movies
+Pluto TV Movies
+Pluto TV Action
+Pluto TV Sci-Fi
+Rakuten TV Top Movies
+Rakuten TV Action
+FilmRise Movies
+FilmRise Action
+FilmRise Sci-Fi
+Cine.AR
+Moviesphere
+Classic Movies
+Action Hollywood Movies
+
+⚽体育与纪录,#genre#
+Red Bull TV
+FIFA+
+NBA TV
+Eurosport 1
+Eurosport 2
+ESPN
+Fox Sports
+beIN Sports
+National Geographic
+Discovery Channel
+History
+NASA TV
+Smithsonian Channel
+Love Nature
+Fashion TV
+MTV
+Vevo Pop
+Trace Urban
